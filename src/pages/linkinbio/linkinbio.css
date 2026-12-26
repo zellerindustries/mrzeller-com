@@ -70,3 +70,20 @@ header .avatar-container img {
 .social a::after {
   content: none;
 }
+
+a[aria-disabled='true'] {
+  border-style: dashed;
+  color: var(--color-text-muted);
+  box-shadow: none;
+  pointer-events: none;
+}
+
+a[aria-disabled='true']::after {
+  content: none;
+}
+
+.coming-soon {
+  margin-left: var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  font-style: italic;
+}
