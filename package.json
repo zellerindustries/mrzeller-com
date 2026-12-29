@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "mz b --overwrite",
-    "start": "mz b --overwrite && npx serve ./dist",
+    "start": "mz b --overwrite && mz serve ./dist",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky || true",
@@ -27,7 +27,6 @@
     "husky": "^9.1.7",
     "linkinator": "^8.1.0",
     "prettier": "^3.9.6",
-    "serve": "^14.2.6",
     "stylelint": "^17.15.0",
     "stylelint-config-standard": "^40.0.0"
   },
