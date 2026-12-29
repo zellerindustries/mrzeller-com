@@ -7,7 +7,11 @@
       "styles": ""
     },
     "externals": {
-      "./node_modules/bootstrap-icons/font/fonts": "fonts"
+      "./node_modules/bootstrap-icons/font/fonts": "fonts",
+      "./node_modules/@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2": "fonts/eb-garamond-latin-wght-normal.woff2",
+      "./node_modules/@fontsource-variable/eb-garamond/files/eb-garamond-latin-ext-wght-normal.woff2": "fonts/eb-garamond-latin-ext-wght-normal.woff2",
+      "./node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2": "fonts/dm-sans-latin-wght-normal.woff2",
+      "./node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-ext-wght-normal.woff2": "fonts/dm-sans-latin-ext-wght-normal.woff2"
     },
     "exclude": []
   },
