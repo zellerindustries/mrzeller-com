@@ -22,8 +22,6 @@
   "devDependencies": {
     "@axe-core/cli": "^4.13.0",
     "@cspell/dict-it-it": "^3.1.6",
-    "@fontsource-variable/dm-sans": "^6.0.1",
-    "@fontsource-variable/eb-garamond": "^6.0.1",
     "cspell": "^10.3.4",
     "htmlhint": "^1.9.2",
     "husky": "^9.1.7",
@@ -33,6 +31,8 @@
     "stylelint-config-standard": "^40.0.0"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/eb-garamond": "^6.0.1",
     "@minimaz/sitekit": "^0.2.0",
     "bootstrap-icons": "^1.13.1"
   },
